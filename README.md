@@ -62,9 +62,9 @@ _Although the Lua is expected to run on Psych versions 0.7+, this does **NOT** m
 * Window Title Information: Displays engine information, along with the currently playing song.
 
   <img width="1673" height="1325" alt="githubss" src="https://github.com/user-attachments/assets/f4acbc48-a8f2-44dc-aae2-5b7fefe7d3d8" />
-  _You either can play like this,_
+   You either can play like this,
   <img width="2313" height="1319" alt="githubss2" src="https://github.com/user-attachments/assets/c077ae1b-b287-4e8a-8bbc-473e73825427" />
- _or this for my ultra wide players :)_
+  or this for my ultra wide players :).
 _This was mostly made thee macOS players lmao, black bars are ewww._
 
 ### Replay System
