@@ -1,4 +1,4 @@
-# **Psych Extended**
+# **Psych Extended (Coming Q1 2027)**
 
 Psych Extended is a gameplay and QoL extension for [Psych Engine](https://github.com/ShadowMario/FNF-PsychEngine), bringing enhanced gameplay customization, HUD improvements, an expanded pause menu, along with a replay system.
 
