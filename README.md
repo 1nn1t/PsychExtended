@@ -25,6 +25,7 @@ _Additional credits will be included as the project develops._
 1. Open your Psych Engine directory.
 
 1. Place the extension Lua in mods/scripts, and replace Psych Engine's Executable with Psych Extended's Executable.
+
    https://github.com/user-attachments/assets/d48dab2e-d414-4d67-92ed-90cc3f9fe789
 1. Then you're done! Launch Psych Extended and Enjoy :)
 ## Compatibility
