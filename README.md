@@ -1,2 +1,77 @@
-# PsychExtended
-Psych Engine, but with some Tweaks!
+# **Psych Extended**
+
+Psych Extended is a gameplay and QoL extension for [Psych Engine](https://github.com/ShadowMario/FNF-PsychEngine), bringing enhanced gameplay customization, HUD improvements, an expanded pause menu, along with a replay system.
+
+This Project is to expand the standard Psych Engine experience while keeping gameplay and functionality familiar, _while using personal, and community made scripts._
+
+## Credits
+
+_**Psych Extended uses work and contributions from several developers**_.
+
+Original contributions include:
+
+Play as Opponent (Script): **Acap09**, _rewritten by **Lulu**_, Window Title: **AstronomicalGaming**, Smooth HPBar: **SadSami**
+
+Additional features like, score display, zoom-to-fill, and side switching (Menu button): **ThtBxtch (Me)**.
+ 
+ 
+ 
+_Additional credits will be included as the project develops._
+
+## Installation
+
+Download the latest release of [Psych Engine](https://github.com/ShadowMario/FNF-PsychEngine).
+
+Open your Psych Engine directory.
+
+Place the extension Lua in mods/scripts, and replace Psych Engine's Executable with Psych Extended's Executable.
+
+Then you're done!
+
+Launch Psych Engine and Enjoy :)
+## Compatibility
+
+Psych Extended is currently supported for the Latest version of Psych Engine, with backports coming in the future.
+
+_Although the Lua is expected to run on Psych versions 0.7+, this does **NOT** mean those older versions will work as expected.
+
+# Features
+
+### Gameplay Enhancements
+
+* Play as the Opponent: You now have the option in the pause menu to play from the opponent's side! (Self Explanatory i know)
+
+* Window Resizing: Overhauled FNF's window system to support pretty much any aspect ratio!
+
+* Replay Menu: Navigate through all of your locally saved replay files.
+
+### HUD Improvements
+
+* Smooth Health Bar: Smoother health bar animations, transitions and icon movement/synchronization.
+
+* Dynamic Health Colors: Smooth color transitions based on the active characters.
+
+* Enhanced Score: Adds a new bar beneath the score stats that tell you how much score and accuracy you gained/lost from a note.
+
+* Instakill Indicator: Adds a Visual indication when the InstaKill modifier is enabled. (Self Explanatory i know)
+
+### Window Improvements
+
+* Zoom-to-Fill: Automatically adjusts gameplay positioning to accommodate different aspect ratios.
+
+* Responsive HUD: Shifts important gameplay elements within the visible area when resizing the window.
+
+* Window Title Information: Displays engine information, along with the currently playing song.
+
+### Replay System
+
+* Automatic Recording: Records player inputs during normal gameplay.
+
+* Replay Playback: Revisit previously recorded runs.
+
+* Browse Replays: Inspect, and manage saved replays.
+
+* Files: Store song, difficulty, score, misses, accuracy, and gameplay modifier information.
+
+* Recorded Gameplay: Applies gameplay settings recorded during playback while retaining the player's original settings after.
+(_This Prevents gameplay settings from being changed while a replay is active._)
