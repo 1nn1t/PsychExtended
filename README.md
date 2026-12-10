@@ -26,7 +26,7 @@ _Additional credits will be included as the project develops._
 
 1. Place the extension Lua in mods/scripts, and replace Psych Engine's Executable with Psych Extended's Executable.
 
-1. Then you're done! Launch Psych Engine and Enjoy :)
+1. Then you're done! Launch Psych Extended and Enjoy :)
 ## Compatibility
 
 Psych Extended is currently supported for the Latest version of Psych Engine, with backports coming in the future.
