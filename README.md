@@ -65,7 +65,7 @@ _Although the Lua is expected to run on Psych versions 0.7+, this does **NOT** m
    You either can play like this,
   <img width="2313" height="1319" alt="githubss2" src="https://github.com/user-attachments/assets/c077ae1b-b287-4e8a-8bbc-473e73825427" />
   or this for my ultra wide players :).
-_This was mostly made thee macOS players lmao, black bars are ewww._
+_This was mostly for made thee macOS players lmao, black bars are ewww._
 
 ### Replay System
 
