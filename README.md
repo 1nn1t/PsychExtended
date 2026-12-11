@@ -11,6 +11,7 @@ _**Psych Extended uses work and contributions from several developers**_.
 Original contributions include:
 
 Play as Opponent (Script): **Acap09**, _rewritten by **Lulu**, Menu Integration by: **Me**_
+
 Window Title: **AstronomicalGaming**, Smooth HPBar: **SadSami**
 
 Additional features like, score display, zoom-to-fill, and replay system by: **Me**.
