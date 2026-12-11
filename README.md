@@ -58,6 +58,10 @@ https://github.com/user-attachments/assets/73f70424-c8a9-4af2-9214-46554a33f48c
 
 * Instakill Indicator: Adds a Visual indication when the InstaKill modifier is enabled. (Self Explanatory i know)
 
+
+https://github.com/user-attachments/assets/8f846e8f-6ec4-42d5-8b55-d40c881d4071
+
+
 ### Window Improvements
 
 * Zoom-to-Fill: Automatically adjusts gameplay positioning to accommodate different aspect ratios.
