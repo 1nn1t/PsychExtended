@@ -50,6 +50,10 @@ _Although the Lua is expected to run on Psych versions 0.7+, this does **NOT** m
 
 * Dynamic Health Colors: Smooth color transitions based on the active characters.
 
+
+https://github.com/user-attachments/assets/73f70424-c8a9-4af2-9214-46554a33f48c
+
+
 * Enhanced Score: Adds a new bar beneath the score stats that tell you how much score and accuracy you gained/lost from a note.
 
 * Instakill Indicator: Adds a Visual indication when the InstaKill modifier is enabled. (Self Explanatory i know)
