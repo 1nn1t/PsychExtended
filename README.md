@@ -88,3 +88,7 @@ _This was mostly for made thee macOS players lmao, black bars are ewww._
 
 * Recorded Gameplay: Applies gameplay settings recorded during playback while retaining the player's original settings after.
 (_This Prevents gameplay settings from being changed while a replay is active._)
+
+<img width="2253" height="1321" alt="image" src="https://github.com/user-attachments/assets/48642de7-63fb-459c-971f-e7d9e8dd3966" />
+
+_Not the final design._
