@@ -12,7 +12,7 @@ Original contributions include:
 
 * Play as Opponent (Script): **Acap09**, _rewritten by **Lulu**, Menu Integration by: **Me**_
 
-* Window Title: **AstronomicalGaming**, 
+* Window Title: **AstronomicalGaming** 
 
 * Smooth HPBar: **SadSami**
 
